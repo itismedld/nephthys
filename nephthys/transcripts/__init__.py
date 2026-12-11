@@ -27,7 +27,7 @@ from nephthys.transcripts.transcripts.stasis import Stasis
 from nephthys.transcripts.transcripts.summer_of_making import SummerOfMaking
 from nephthys.transcripts.transcripts.taiyaki import Taiyaki
 from nephthys.transcripts.transcripts.terra import Terra
-from nephthys.transcripts.transcripts.Uplink import Uplink
+from nephthys.transcripts.transcripts.uplink import Uplink
 
 transcripts: List[Type[Transcript]] = [
     Identity,
